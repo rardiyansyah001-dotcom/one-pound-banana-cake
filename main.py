@@ -13,19 +13,19 @@ import os
 RECIPE = (
     "1 lb (454 g) each: plain flour, soft butter, caster sugar, eggs (9), "
     "very ripe bananas (4, black-spotted). Heat oven to 180\u00b0C (350\u00b0F); "
-    "butter and line a 23 cm round tin. Mash the bananas well. Cream butter and sugar "
+    "butter and line a 23 cm round tin. Mash bananas. Cream butter and sugar "
     "4 min until pale and fluffy. Beat in eggs one at a time, then bananas "
     "and 1 tsp vanilla. Fold in flour, 1 tsp baking powder, \u00bd tsp soda, "
-    "\u00bd tsp salt, just until no streaks remain. Bake 50\u201355 min until "
+    "\u00bd tsp salt, until no streaks remain. Bake 50\u201355 min until "
     "deep gold, a skewer comes out with moist crumbs and the top springs "
     "back. Cool 10 min in the tin, then turn out. Slice warm: tender golden "
-    "crumb, caramelised edges, banana in every bite, warm toffee in the air.\n"
+    "crumb, caramelised edges, banana in every bite, toffee in the air.\n"
     "Variations: (1) Brown-butter walnut: brown the butter; add 100 g "
     "toasted walnuts. (2) Chocolate swirl: marble in 100 g melted dark "
     "chocolate.\n"
     "Tips: (1) Moist crumb: weigh, don't scoop; stop once streak-free "
     "\u2014 overmixing dries it. (2) Even rise: room-temperature butter and "
-    "eggs; a fully hot oven. (3) Banana flavour: bananas black all over "
+    "eggs; a fully hot oven lifts it at once. (3) Banana flavour: bananas black all over "
     "\u2014 under-ripe fruit bakes bland."
 )
 
